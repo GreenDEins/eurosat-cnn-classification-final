@@ -1,0 +1,4 @@
+Model,Accuracy,Precision (macro),Recall (macro),F1 (macro),F1 (weighted)
+Custom CNN,0.9533,0.9547,0.9522,0.9530,0.9532
+MobileNetV2,0.9704,0.9698,0.9695,0.9695,0.9703
+ResNet50,0.9805,0.9798,0.9797,0.9797,0.9805
